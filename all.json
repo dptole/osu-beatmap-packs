@@ -1,5 +1,118 @@
 [
     {
+        "packTag": "S1898",
+        "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/S1898?format=raw",
+        "packUrl": "https://osu.ppy.sh/beatmaps/packs/S1898",
+        "data": {
+            "name": "",
+            "url": "https://packs.ppy.sh/S1898%20-%20osu%21%20Beatmap%20Pack%20%231898.zip",
+            "uploadedAt": "2026-11-29",
+            "author": "Shige-Tori[a]",
+            "beatmaps": [
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2148067",
+                    "artist": "BUTAOTOME",
+                    "title": "Yurara Kamishibai"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2359377",
+                    "artist": "Kola Kid",
+                    "title": "2punk2suck"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2451083",
+                    "artist": "Juztan",
+                    "title": "To the B3AT!"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2525198",
+                    "artist": "Imy",
+                    "title": "Synapse"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2540512",
+                    "artist": "Camellia",
+                    "title": "Jingle (Metal Arrange / Cover)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2574194",
+                    "artist": "ILLIT",
+                    "title": "jellyous"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2587685",
+                    "artist": "Fleshgod Apocalypse",
+                    "title": "The Imposition"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2595811",
+                    "artist": "Clean Tears feat. Hatsune Miku",
+                    "title": "One Half"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2598440",
+                    "artist": "Ariabl'eyeS",
+                    "title": "Romanesque Romancia"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2598741",
+                    "artist": "Adust Rain",
+                    "title": "Dust & Rain"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2604255",
+                    "artist": "EmoCosine",
+                    "title": "Black sour Ruby"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2608232",
+                    "artist": "Halle Uchida",
+                    "title": "Bokura wa Niku de Dekiteiru"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2608454",
+                    "artist": "Ice",
+                    "title": "L0 -the conclusion-"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2616913",
+                    "artist": "Jack Stauber",
+                    "title": "There's Something Happening"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2626239",
+                    "artist": "Wasureranneyo",
+                    "title": "Nannmonee (TV Size)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2638469",
+                    "artist": "ABSOLUTE CASTAWAY",
+                    "title": "Kaleido Parade"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2640379",
+                    "artist": "Tokino Mary",
+                    "title": "Tokyo Teddy Bear"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2640403",
+                    "artist": "BilliumMoto",
+                    "title": "life flashes before weeb eyes"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2641024",
+                    "artist": "7!!",
+                    "title": "Lovers (TV Size)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2651122",
+                    "artist": "Shinsei Kamattechan",
+                    "title": "Yuugure no Tori"
+                }
+            ]
+        }
+    },
+    {
         "packTag": "SM391",
         "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/SM391?format=raw",
         "packUrl": "https://osu.ppy.sh/beatmaps/packs/SM391",
