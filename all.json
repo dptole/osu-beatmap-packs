@@ -1,5 +1,344 @@
 [
     {
+        "packTag": "ST454",
+        "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/ST454?format=raw",
+        "packUrl": "https://osu.ppy.sh/beatmaps/packs/ST454",
+        "data": {
+            "name": "",
+            "url": "https://packs.ppy.sh/ST454%20-%20osu%21taiko%20Beatmap%20Pack%20%23454.zip",
+            "uploadedAt": "2026-12-04",
+            "author": "Shige-Tori[a]",
+            "beatmaps": [
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2221852",
+                    "artist": "kaitendaentai",
+                    "title": "Two-headed Zero"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2240031",
+                    "artist": "Frums",
+                    "title": "Jam with Pancake"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2371976",
+                    "artist": "grandvalira",
+                    "title": "Tu alfagra land mitt"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2562590",
+                    "artist": "Kou!",
+                    "title": "Hyouryuu Hyourei"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2569152",
+                    "artist": "Marmalade butcher",
+                    "title": "Ushinahareru Runazuki"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2576441",
+                    "artist": "Aitsuki Nakuru",
+                    "title": "Totemo Suteki na Rokugatsu Deshita"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2577359",
+                    "artist": "ZxNX",
+                    "title": "DECAY"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2590543",
+                    "artist": "Igorrr & Ruby My Dear",
+                    "title": "Biquette"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2596835",
+                    "artist": "Kobaryo",
+                    "title": "Sulyvahn [feat. USAO]"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2600080",
+                    "artist": "cygnus",
+                    "title": "AxoqLixil"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2609794",
+                    "artist": "Waterflame",
+                    "title": "Time Machine (Cut Ver.)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2625452",
+                    "artist": "seatrus",
+                    "title": "Welcome to the New World"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2633831",
+                    "artist": "DIVELA feat. Hatsune Miku",
+                    "title": "Blue Union"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2636207",
+                    "artist": "O2i3",
+                    "title": "Melco, Melco"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2641797",
+                    "artist": "Shifuo",
+                    "title": "Madoka ga Fukkireta"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2647290",
+                    "artist": "Iron Frill",
+                    "title": "Jellyfish"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2650023",
+                    "artist": "Good Kid",
+                    "title": "Cicada (Cut Ver.)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2652052",
+                    "artist": "yuxuki waga feat. IA",
+                    "title": "Changes"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2653730",
+                    "artist": "Mili",
+                    "title": "Ikutoshitsuki"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2655267",
+                    "artist": "Toxi$, Dora",
+                    "title": "ZNAK"
+                }
+            ]
+        }
+    },
+    {
+        "packTag": "S1901",
+        "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/S1901?format=raw",
+        "packUrl": "https://osu.ppy.sh/beatmaps/packs/S1901",
+        "data": {
+            "name": "",
+            "url": "https://packs.ppy.sh/S1901%20-%20osu%21%20Beatmap%20Pack%20%231901.zip",
+            "uploadedAt": "2026-12-04",
+            "author": "Shige-Tori[a]",
+            "beatmaps": [
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2013634",
+                    "artist": "Dessiderium",
+                    "title": "Shadow Burn"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2099534",
+                    "artist": "55x55",
+                    "title": "GTA 6 (feat. SIENDUK)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2118092",
+                    "artist": "t+pazolite",
+                    "title": "do i smile?"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2272191",
+                    "artist": "Kotone",
+                    "title": "RESIST"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2298016",
+                    "artist": "Yooh",
+                    "title": "Ice Angel"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2364652",
+                    "artist": "FROZEN QUALIA",
+                    "title": "Ao to Kodou"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2401422",
+                    "artist": "Link\"0",
+                    "title": "rezehv"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2424362",
+                    "artist": "Galactikraken & Jonathan Young",
+                    "title": "Starship Velociraptor"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2435872",
+                    "artist": "Mark Ronson",
+                    "title": "Uptown Funk feat. Bruno Mars"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2449272",
+                    "artist": "xaev",
+                    "title": "some people need to quit music"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2482178",
+                    "artist": "ShinRa-Bansho",
+                    "title": "Nonfic Inbouron"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2532592",
+                    "artist": "Kardashev",
+                    "title": "Edge of Forever"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2540976",
+                    "artist": "Frums",
+                    "title": "Restoration Lake (Extended Edit)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2542447",
+                    "artist": "BAD NERVES",
+                    "title": "NEW SHAPES"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2558484",
+                    "artist": "Ramsey",
+                    "title": "Goodbye (Rameses B Bootleg)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2575453",
+                    "artist": "Perfume",
+                    "title": "Communication"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2577760",
+                    "artist": "Ludicin",
+                    "title": "Signal"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2592848",
+                    "artist": "ELFENSJoN",
+                    "title": "BLANCNEIGE"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2611772",
+                    "artist": "cygnus",
+                    "title": "Magnificence"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2646712",
+                    "artist": "Shinozaki Ayato feat. Ohsera Ai",
+                    "title": "Warawa o Zokusei e Tsuretette!"
+                }
+            ]
+        }
+    },
+    {
+        "packTag": "S1900",
+        "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/S1900?format=raw",
+        "packUrl": "https://osu.ppy.sh/beatmaps/packs/S1900",
+        "data": {
+            "name": "",
+            "url": "https://packs.ppy.sh/S1900%20-%20osu%21%20Beatmap%20Pack%20%231900.zip",
+            "uploadedAt": "2026-12-03",
+            "author": "Shige-Tori[a]",
+            "beatmaps": [
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/1910982",
+                    "artist": "Suzuki Konomi",
+                    "title": "Absolute Soul"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/1980494",
+                    "artist": "Autechre",
+                    "title": "Pen Expers"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2099902",
+                    "artist": "Xanthochroid",
+                    "title": "Of Strength and the Lust for Power"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2302116",
+                    "artist": "Yousei Teikoku",
+                    "title": "Kanzen Houkai Paradox (Cut Ver.)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2310711",
+                    "artist": "TEARS OF TRAGEDY",
+                    "title": "Euclase"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2323312",
+                    "artist": "kessoku band",
+                    "title": "Hikari no Naka e"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2433725",
+                    "artist": "Fear, and Loathing in Las Vegas",
+                    "title": "Let Me Hear (TV Size)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2507757",
+                    "artist": "MOCKER44. feat. Xing Chen",
+                    "title": "Shi Kong Mang"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2509392",
+                    "artist": "ishikinonaikranke",
+                    "title": "kiminozanshihabokunihuru"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2509574",
+                    "artist": "DECO*27",
+                    "title": "Ai Kotoba V feat. Hatsune Miku"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2533466",
+                    "artist": "Fuki",
+                    "title": "Kuruizake Setsugetsuka (Game Ver.)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2543053",
+                    "artist": "Guiano",
+                    "title": "Type feat. RIM"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2547974",
+                    "artist": "MALIKLIYA",
+                    "title": "Burial"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2602282",
+                    "artist": "Willy Rodriguez",
+                    "title": "Vampira"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2634372",
+                    "artist": "Falling In Reverse (feat. Corey Taylor and Serj Tankian)",
+                    "title": "Joseph"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2644111",
+                    "artist": "voira",
+                    "title": "Jade Serenity"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2644171",
+                    "artist": "CELESTYN, FlowerKidV",
+                    "title": "NAOMI"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2645343",
+                    "artist": "Deafheaven",
+                    "title": "Sunbather (10th Anniversary Remix / Remaster)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2651641",
+                    "artist": "Rin",
+                    "title": "Muenzuka set 10 ~ Tamashii no Hana"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2654549",
+                    "artist": "NANAOAKARI",
+                    "title": "Pit (TV Size)"
+                }
+            ]
+        }
+    },
+    {
         "packTag": "SM392",
         "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/SM392?format=raw",
         "packUrl": "https://osu.ppy.sh/beatmaps/packs/SM392",

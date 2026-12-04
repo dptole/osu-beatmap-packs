@@ -1,5 +1,8 @@
 | Name | Uploaded at | URL |
 | - | - | - |
+|  | 2026-12-04 | https://packs.ppy.sh/ST454%20-%20osu%21taiko%20Beatmap%20Pack%20%23454.zip |
+|  | 2026-12-04 | https://packs.ppy.sh/S1901%20-%20osu%21%20Beatmap%20Pack%20%231901.zip |
+|  | 2026-12-03 | https://packs.ppy.sh/S1900%20-%20osu%21%20Beatmap%20Pack%20%231900.zip |
 |  | 2026-11-30 | https://packs.ppy.sh/SM392%20-%20osu%21mania%20Beatmap%20Pack%20%23392.zip |
 |  | 2026-11-30 | https://packs.ppy.sh/ST453%20-%20osu%21taiko%20Beatmap%20Pack%20%23453.zip |
 |  | 2026-11-30 | https://packs.ppy.sh/SC176%20-%20osu%21catch%20Beatmap%20Pack%20%23176.zip |
