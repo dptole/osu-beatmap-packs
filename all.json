@@ -1,5 +1,118 @@
 [
     {
+        "packTag": "S1904",
+        "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/S1904?format=raw",
+        "packUrl": "https://osu.ppy.sh/beatmaps/packs/S1904",
+        "data": {
+            "name": "",
+            "url": "https://packs.ppy.sh/S1904%20-%20osu%21%20Beatmap%20Pack%20%231904.zip",
+            "uploadedAt": "2026-12-08",
+            "author": "Shige-Tori[a]",
+            "beatmaps": [
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2083403",
+                    "artist": "Unreal Sign",
+                    "title": "Hi-tech Transmitter"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2311012",
+                    "artist": "44teru-k",
+                    "title": "Kyousoukyoku \"Tsubaki\" Daiichi Gakushou"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2359567",
+                    "artist": "ink street 101",
+                    "title": "obrechyonnyy"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2360453",
+                    "artist": "xi-on",
+                    "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2442795",
+                    "artist": "Sobrem",
+                    "title": "Off-grid"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2526063",
+                    "artist": "ShinRa-Bansho",
+                    "title": "Itazura Sensation"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2538056",
+                    "artist": "Imperial Circus Dead Decadence",
+                    "title": "BRING+EYES=DEATH+INVITE"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2560048",
+                    "artist": "Tyrfing",
+                    "title": "Verflucht"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2569611",
+                    "artist": "kikoyu",
+                    "title": "FALSE SECURITY"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2581219",
+                    "artist": "Adust Rain",
+                    "title": "Dust & Rain"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2598290",
+                    "artist": "Good Kid",
+                    "title": "Alone With Me"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2599714",
+                    "artist": "Clark Rainbow",
+                    "title": "user_97"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2600455",
+                    "artist": "endofsystem",
+                    "title": "silly bnuy song"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2600633",
+                    "artist": "cygnus",
+                    "title": "magic stone \"Iristia\""
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2602038",
+                    "artist": "kuru x miraie",
+                    "title": "re:start"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2603544",
+                    "artist": "Clark Rainbow",
+                    "title": "please dont hack me!!!!"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2643238",
+                    "artist": "Doomsday",
+                    "title": "ZestTea"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2652969",
+                    "artist": "Clark Rainbow",
+                    "title": "Chainsaw"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2654037",
+                    "artist": "Earth Star Dream",
+                    "title": "Yumeiro Toridori Parade"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2655556",
+                    "artist": "PK Turtles",
+                    "title": "Desire and greed"
+                }
+            ]
+        }
+    },
+    {
         "packTag": "SM394",
         "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/SM394?format=raw",
         "packUrl": "https://osu.ppy.sh/beatmaps/packs/SM394",
