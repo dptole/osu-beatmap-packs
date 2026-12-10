@@ -1,5 +1,118 @@
 [
     {
+        "packTag": "S1905",
+        "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/S1905?format=raw",
+        "packUrl": "https://osu.ppy.sh/beatmaps/packs/S1905",
+        "data": {
+            "name": "",
+            "url": "https://packs.ppy.sh/S1905%20-%20osu%21%20Beatmap%20Pack%20%231905.zip",
+            "uploadedAt": "2026-12-09",
+            "author": "Shige-Tori[a]",
+            "beatmaps": [
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/500631",
+                    "artist": "Utsu-P, Minatsuki Toka (Pandolist-P)",
+                    "title": "Natsu Matsuri"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/1745214",
+                    "artist": "ZAQ",
+                    "title": "Extra Revolution"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2166607",
+                    "artist": "Hamu feat. Natsuki Karin",
+                    "title": "Sunao ni Naritai (osu! Edit Ver.)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2363199",
+                    "artist": "SawanoHiroyuki[nZk]:mizuki",
+                    "title": "e of s"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2401017",
+                    "artist": "ZHIEND",
+                    "title": "Vanishing Day (Japanese Ver.)"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2417936",
+                    "artist": "kis-kis",
+                    "title": "stokgol'mskiy sindrom"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2473050",
+                    "artist": "Yuyoyuppe",
+                    "title": "\"S\""
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2516812",
+                    "artist": "Ado",
+                    "title": "Vivarium"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2531543",
+                    "artist": "Joker",
+                    "title": "GUILLOTINE"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2543312",
+                    "artist": "mirawi",
+                    "title": "Neko Nabe"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2577324",
+                    "artist": "Liao",
+                    "title": "Fragmentalism"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2588874",
+                    "artist": "WhiteSakata",
+                    "title": "Futurecore 0331"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2600271",
+                    "artist": "voira",
+                    "title": "Jade Serenity"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2602898",
+                    "artist": "mimizu",
+                    "title": "imperfect person"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2605535",
+                    "artist": "aidolon",
+                    "title": "Origins"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2605758",
+                    "artist": "mimizu feat. Kasane Teto SV",
+                    "title": "Tatakina"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2627520",
+                    "artist": "25-ji, Nightcord de. x MEIKO",
+                    "title": "Lagtrain"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2642008",
+                    "artist": "Paramore",
+                    "title": "Emergency"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2645192",
+                    "artist": "Adust Rain",
+                    "title": "Eleven Stud"
+                },
+                {
+                    "url": "https://osu.ppy.sh/beatmapsets/2651235",
+                    "artist": "Chinatsu Akasaki, Haruka Tomatsu, Aki Toyosaki",
+                    "title": "Wa! Moon! dass! cry! (TV Size)"
+                }
+            ]
+        }
+    },
+    {
         "packTag": "S1904",
         "rawPackUrl": "https://osu.ppy.sh/beatmaps/packs/S1904?format=raw",
         "packUrl": "https://osu.ppy.sh/beatmaps/packs/S1904",
